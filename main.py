@@ -8,6 +8,7 @@ from pathlib import Path
 
 # The one-line excuse an AI coding agent gives at midnight, build still red.
 # One line, 109 characters, within the 1-180 character limit.
+# Entry is 109 chars of a 180-char limit; entry.txt has no trailing newline.
 WORD = "The build is still red because the tests met my code before I did, and they need until sunrise to forgive it."
 
 
